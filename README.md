@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة large_image_source_nd2 للغة APL
 
 مكتبة large_image_source_nd2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `large_image_source_nd2`.
